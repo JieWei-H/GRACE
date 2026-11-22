@@ -1,6 +1,6 @@
 # GRACE: GRaph Autoregressive Complex gEneration
 
-**Version 1.1.0 (2026-11-15)** — adds the revision analyses: node-embedding ablation, seed-conditional held-out evaluation with per-group seeds, and pretraining-corpus versus held-out overlap quantification.
+**Version 1.1.0 (2026-11-15)** — adds the revision analyses: node-embedding ablation, seed-conditional held-out evaluation with per-group seeds, pretraining-corpus versus held-out overlap quantification, and removal of held-out leakage from the pretraining corpus (`03_corpus_construction/Filter_Heldout_Contiguous.py`).
 
 GRACE reformulates protein complex prediction from protein-protein interaction (PPI) networks as a **graph-conditioned autoregressive generation** problem. It fuses ESM-2 sequence semantics with PPI topology via a graph-structure embedding module, and decodes complex-member sequences under functional calibration provided by a topology-aware similarity bias.
 
