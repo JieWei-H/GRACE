@@ -1,6 +1,6 @@
 # GRACE: GRaph Autoregressive Complex gEneration
 
-**Version 1.1.0 (2026-11-15)** — adds the revision analyses: node-embedding ablation, seed-conditional held-out evaluation with per-group seeds, pretraining-corpus versus held-out overlap quantification, and removal of held-out leakage from the pretraining corpus (`03_corpus_construction/Filter_Heldout_Contiguous.py`).
+**Version 1.1.0 (2026-11-26)** — adds the revision analyses: node-embedding ablation, seed-conditional held-out evaluation with per-group seeds, pretraining-corpus versus held-out overlap quantification, and removal of held-out leakage from the pretraining corpus (`03_corpus_construction/Filter_Heldout_Contiguous.py`).
 
 GRACE reformulates protein complex prediction from protein-protein interaction (PPI) networks as a **graph-conditioned autoregressive generation** problem. It fuses ESM-2 sequence semantics with PPI topology via a graph-structure embedding module, and decodes complex-member sequences under functional calibration provided by a topology-aware similarity bias.
 
@@ -123,7 +123,7 @@ python Eval_Model-100.py --output_file generation_results.pkl
 python Eval.py
 python Eval-Score.py                            # Precision / Recall / F-measure / Global MMR / Mean MMR
 
-# 5. (Optional) Held-out zero-shot evaluation (09_heldout_evaluation/)
+# 5. (Optional) Held-out evaluation on unseen subunit compositions (09_heldout_evaluation/)
 python Eval_Model.py && python Eval.py
 ```
 
